@@ -1,5 +1,9 @@
 # Stretchy Head
 
+![Stretchy Head: grab the face, stretch it, let go](stretchy-head-demo.gif)
+
+*The original head, live at [hannarodgers.com](https://hannarodgers.com). The template ships with a placeholder you replace with your own.*
+
 A Super Mario 64-style interactive 3D head for a web page: grab the face, it stretches, let go and it springs back. Small pulls hold as poses; big pulls snap everything back. The head follows the pointer with its eyes, reacts when it is yanked too hard, dances when ignored and falls asleep when left alone.
 
 One `index.html`, no frameworks, no build step, no server. Runs in any modern browser, phones included.
